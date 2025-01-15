@@ -1,0 +1,2 @@
+## Installation with Conda
+﻿If you experience SSL errors when attempting to install and run Starfish with conda, try installing the `cryptography` python package. Do this by activating your conda environment with `conda activate <name_of_environment>` and then running `pip install cryptography`. 
